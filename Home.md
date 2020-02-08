@@ -1,3 +1,5 @@
+>あなたの時間を記録、分析しよう。
+
 Welcome to the Chronalyzer wiki!
 
 ## 概要
